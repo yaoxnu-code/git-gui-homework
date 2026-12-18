@@ -1,0 +1,93 @@
+﻿Diagnose log at 2026-12-14T19:59:34Z
+
+AppPath: C:\Program Files\Git\ucrt64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\ucrt64\bin\
+Version: 3.1.0+5c25c980e233961639704b4201a1e0e0e8a32326
+
+------------
+Diagnostic: Environment
+Outcome: Success
+Log:
+OSType: Windows
+OSVersion: 10.0.26300.0
+Reading environment variables
+Variables:
+USERPROFILE=C:\Users\sasha
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_21760_RLFPNMSRXSWMKRKP
+COMSPEC=C:\WINDOWS\system32\cmd.exe
+ProgramFiles(x86)=C:\Program Files (x86)
+LOCALAPPDATA=C:\Users\sasha\AppData\Local
+OneDrive=C:\Users\sasha\OneDrive
+OneDriveConsumer=C:\Users\sasha\OneDrive
+AGENT_STARTUP_SESSION_ID=50e38ce9a1cb458fb9f4ee7850ad94a5
+GIT_TRACE2_PARENT_NAME=diagnose
+QWEN_AGENT_CUA_BIN=C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.4.2.326\resources\quantum_apps\cowork-agent-host.asar.unpacked\engine\win\cua.exe
+AGENT_PROCESS_EPOCH=cowork-agent-host-11364-1797043747008
+ProgramData=C:\ProgramData
+EFC_13868_4126798990=1
+WINDIR=C:\WINDOWS
+QWEN_AGENT_SKILL_SDK_DIR=C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.4.2.326\resources\quantum_apps\cowork-agent-host.asar.unpacked\engine\node_modules\@ali\qwen-agent-skill-sdk
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+NODE_PATH=C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\npm\local\sets\7c964d3400cb80971211a0c2561f2b90\node_modules
+QWEN_AGENT_NODE=C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\bins\node.exe
+USERNAME=sasha
+SHLVL=1
+SYSTEMROOT=C:\WINDOWS
+GIT_TRACE2_PARENT_SID=e891a40b-caf6-4bc8-b8e4-e32c0148d334
+ZES_ENABLE_SYSMAN=1
+WPK_READ_HANDLE1=196
+ORIGINAL_XDG_CURRENT_DESKTOP=undefined
+PYTHONPATH=C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\pip\local\sets\27a9bd843e33ed6d49f4630b60d45dda;C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\pip\local\sets\5420f715291ce432edff914334641363;C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\pip\local\sets\9304c8ce6b923c74d5637ac5fd135835
+HOMEDRIVE=C:
+PROCESSOR_REVISION=c502
+PYTHONIOENCODING=utf-8
+QWEN_AGENT_BUNDLE_RESOURCE_ROOT=C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.4.2.326\resources\quantum_apps\cowork-agent-host.asar.unpacked\engine
+PATH=C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\components\bash\versions\5.3.20.2\usr\bin;C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\components\bash\versions\5.3.20.2\git\cmd;C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\components\bash\versions\5.3.20.2\git\mingw64\bin;C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\components\bash\versions\5.3.20.2\git\usr\bin;C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\bins;C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.4.2.326\agent_host;C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\runtimes\python\3.14.6;C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.4.2.326;C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\npm\local\sets\7c964d3400cb80971211a0c2561f2b90\node_modules\.bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\dotnet;C:\Program Files\Git\cmd;C:\Users\sasha\AppData\Local\Microsoft\WindowsApps;C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.1.5.294;C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.2.0.298;C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.3.0.311;C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.3.5.317;C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.3.7.321;C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.4.0.324;C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\components\libreoffice\versions\26.826.12353.1\lo-win-headless-26.8.0.3\program
+WPK_READ_HANDLE2=208
+GIT_CONFIG_SYSTEM=C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\components\bash\versions\5.3.20.2\git\etc\gitconfig
+EFC_13868_1592913036=1
+PROGRAMFILES=C:\Program Files
+SESSIONNAME=Console
+HOMEPATH=\Users\sasha
+PROCESSOR_LEVEL=6
+TEMP=C:\Users\sasha\AppData\Local\Temp
+_=C:/Users/sasha/AppData/Local/Qianwen/User Data/qwen-agent/resources/components/bash/versions/5.3.20.2/usr/bin/timeout
+QWEN_WORKBENCH_DESIGN_ASSETS=C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\runtime\workbench-design\67204b9c7f2f2571cd9f
+ProgramW6432=C:\Program Files
+USERDOMAIN=LAPTOP-MH9TQTHT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 197 Stepping 2, GenuineIntel
+QWEN_AGENT_CUA_APP_INSTRUCTIONS_MODE=skillhub
+USERDOMAIN_ROAMINGPROFILE=LAPTOP-MH9TQTHT
+QWEN_AGENT_RG_PATH=C:\Users\sasha\AppData\Local\Programs\QianwenApp\5.4.2.326\resources\quantum_apps\cowork-agent-host.asar.unpacked\engine\node_modules\@vscode\ripgrep-win32-x64\bin\rg.exe
+APPDATA=C:\Users\sasha\AppData\Roaming
+COMMONPROGRAMFILES=C:\Program Files\Common Files
+DriverData=C:\Windows\System32\Drivers\DriverData
+PSModulePath=C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+ALLUSERSPROFILE=C:\ProgramData
+CUA_LOG_ROOT=C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\cua\logs
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+NUMBER_OF_PROCESSORS=14
+COMPUTERNAME=LAPTOP-MH9TQTHT
+PWD=C:/Users/sasha/Desktop/ip/4/example
+TMP=C:\Users\sasha\AppData\Local\Temp
+PROCESSOR_ARCHITECTURE=AMD64
+CommonProgramW6432=C:\Program Files\Common Files
+LOGONSERVER=\\LAPTOP-MH9TQTHT
+HOME=C:\Users\sasha\AppData\Local\Qianwen\User Data\qwen-agent\resources\components\bash\versions\5.3.20.2\home\sasha
+TERM=xterm-256color
+PUBLIC=C:\Users\Public
+OS=Windows_NT
+SYSTEMDRIVE=C:
+------------
+Diagnostic: File system
+Outcome: Success
+Log:
+Temporary directory is 'C:\Users\sasha\AppData\Local\Temp\'
+Checking basic file I/O
+Writing to temporary file 'C:\Users\sasha\AppData\Local\Temp\d5744b94abcdb7f0e2801c21'
+Reading from temporary file 'C:\Users\sasha\AppData\Local\Temp\d5744b94abcdb7f0e2801c21'
+Deleting temporary file 'C:\Users\sasha\AppData\Local\Temp\d5744b94abcdb7f0e2801c21'
+Testing IFileSystem instance
+UserHomePath: C:\Users\sasha
+UserDataDirectoryPath: C:\Users\sasha\.gcm
+GetCurrentDirectory(): C:\Users\sasha\Desktop\ip\4\example
